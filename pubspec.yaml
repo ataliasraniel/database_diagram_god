@@ -1,0 +1,22 @@
+name: database_diagram_god
+description: "A new Flutter project."
+publish_to: 'none'
+version: 0.1.0+1
+
+environment:
+  sdk: ^3.11.1
+
+dependencies:
+  collection: ^1.19.1
+  flutter:
+    sdk: flutter
+  get: ^4.7.3
+  shared_preferences: ^2.5.4
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
